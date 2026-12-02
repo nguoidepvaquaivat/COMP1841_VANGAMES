@@ -1,0 +1,19 @@
+/* Tabler UI is loaded only by admin.php. These few tokens keep it on-brand. */
+html[data-theme="dark"] .page-admin .admin-dashboard{--tblr-body-bg:#09090b;--tblr-bg-surface:#151518;--tblr-card-bg:#151518;--tblr-border-color:#303036;--tblr-body-color:#f2f2f3;--tblr-muted:#a4a4ad;--tblr-primary:#df777d;--tblr-danger:#df777d;color:#f2f2f3}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:.75rem!important}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-stat{padding:1rem!important;border:0!important;border-radius:6px!important;background:#151518!important;box-shadow:inset 0 0 0 1px #303036!important}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-panel{border:0!important;background:transparent!important;box-shadow:none!important}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-row,html[data-theme="dark"] .page-admin .admin-dashboard .admin-request{border:0!important;border-radius:6px!important;background:#151518!important;box-shadow:inset 0 0 0 1px #2c2c32!important}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-row:hover,html[data-theme="dark"] .page-admin .admin-dashboard .admin-request:hover{background:#1a1a1f!important}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-review-filter .form-control,html[data-theme="dark"] .page-admin .admin-dashboard .admin-review-filter .form-select{border-color:#414149!important;background:#16161a!important;color:#f2f2f3!important;box-shadow:none!important}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-review-filter .btn{border:0!important;background:#c84249!important;color:#fff!important}
+html[data-theme="dark"] .page-admin .admin-dashboard .admin-review-filter a.btn{background:transparent!important;color:#df777d!important}
+@media(max-width:760px){html[data-theme="dark"] .page-admin .admin-dashboard .admin-stats{grid-template-columns:1fr!important}}
+.admin-async-feedback{position:fixed;z-index:100;right:1.25rem;bottom:1.25rem;margin:0;padding:.7rem .9rem;border-radius:6px;background:#17231c;color:#ccefd8;font-size:.78rem;font-weight:700;box-shadow:0 10px 24px rgba(0,0,0,.25)}.admin-async-feedback.is-error{background:#351d22;color:#ffbdc4}
+html[data-theme="dark"] .page-admin .admin-dashboard .request-actions{justify-content:flex-start!important;gap:.45rem!important}html[data-theme="dark"] .page-admin .admin-dashboard .request-actions form:last-child{margin-left:auto!important}html[data-theme="dark"] .page-admin .admin-dashboard .request-actions button{min-width:108px!important;white-space:nowrap!important}@media(max-width:760px){html[data-theme="dark"] .page-admin .admin-dashboard .request-actions form:last-child{margin-left:0!important}}
+.page-admin [data-admin-item]{transition:opacity .18s ease,transform .18s ease,filter .18s ease}.page-admin [data-admin-item].is-removing{opacity:0;transform:translateX(10px);filter:blur(2px)}.page-admin [data-admin-item].is-hidden{opacity:.62}
+html[data-theme="dark"] .page-admin .admin-dashboard #requests{border-top:0!important;padding-top:0!important}
+html:not([data-theme="light"]) body.page-admin .admin-dashboard>#requests.admin-panel.review-section.card{border:0!important;border-top:0!important;border-bottom:0!important;box-shadow:none!important;outline:0!important}
+html:not([data-theme="light"]) body.page-admin .admin-dashboard>.admin-panel.review-section{border:0!important;border-top:0!important;border-bottom:0!important;box-shadow:none!important;outline:0!important;background:transparent!important}
+/* Support inbox keeps the request card border, but has no divider below its heading. */
+html:not([data-theme="light"]) body.page-admin .admin-dashboard #requests>.admin-panel-heading{margin-bottom:.7rem!important;padding-bottom:0!important;border:0!important;box-shadow:none!important}

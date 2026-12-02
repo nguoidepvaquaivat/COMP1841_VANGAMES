@@ -1,0 +1,96 @@
+{
+    "generated_at": "2026-12-01T17:01:30+00:00",
+    "safe_mode": "read-only database checks",
+    "results": [
+        {
+            "id": "UT-01",
+            "feature": "HTML output escaping",
+            "status": "PASS",
+            "detail": "Both output helpers escaped script-like markup, quotes and ampersands."
+        },
+        {
+            "id": "UT-02",
+            "feature": "CSRF token validation",
+            "status": "PASS",
+            "detail": "Issued 64-character token was accepted; altered token was rejected."
+        },
+        {
+            "id": "ST-01",
+            "feature": "PDO connection configuration",
+            "status": "PASS",
+            "detail": "PDO, utf8mb4 DSN and exception mode were found in the connection code."
+        },
+        {
+            "id": "ST-02",
+            "feature": "Create Review validation and prepared insert",
+            "status": "PASS",
+            "detail": "Login, CSRF, 1\u20135 rating validation and prepared review insert were found."
+        },
+        {
+            "id": "ST-03",
+            "feature": "Update Review ownership and validation",
+            "status": "PASS",
+            "detail": "Owner-scoped review selection/update and CSRF validation were found."
+        },
+        {
+            "id": "ST-04",
+            "feature": "Delete Review ownership and request method",
+            "status": "PASS",
+            "detail": "POST-only, CSRF and owner-scoped review deletion were found."
+        },
+        {
+            "id": "ST-05",
+            "feature": "Like and Library AJAX protections",
+            "status": "PASS",
+            "detail": "Like and Library endpoints require login and CSRF and return JSON."
+        },
+        {
+            "id": "ST-06",
+            "feature": "Contact form validation and delivery status handling",
+            "status": "PASS",
+            "detail": "Contact validation, prepared insert, mail call and failed-delivery handling were found."
+        },
+        {
+            "id": "ST-07",
+            "feature": "Administrator authorisation and moderation endpoints",
+            "status": "PASS",
+            "detail": "Administrator role guard protects moderation and administrative actions."
+        },
+        {
+            "id": "ST-08",
+            "feature": "Accessibility markup foundations",
+            "status": "PASS",
+            "detail": "Skip link, accessible names, game-cover alt text and visible skip-link focus styling were found."
+        },
+        {
+            "id": "DB-01",
+            "feature": "Required relational tables",
+            "status": "PASS",
+            "detail": "All eleven expected VANGAMES relational tables were present in the live database."
+        },
+        {
+            "id": "DB-02",
+            "feature": "Game, genre and review JOIN query",
+            "status": "PASS",
+            "detail": "Read-only game/review aggregate JOIN executed successfully."
+        },
+        {
+            "id": "DB-03",
+            "feature": "Duplicate Like prevention",
+            "status": "PASS",
+            "detail": "No duplicate member/game Like pairs were returned."
+        },
+        {
+            "id": "DB-04",
+            "feature": "Duplicate Library entry prevention",
+            "status": "PASS",
+            "detail": "No duplicate saved-game pairs were returned for either members or guest visitor keys."
+        },
+        {
+            "id": "DB-05",
+            "feature": "Orphaned relationship records",
+            "status": "PASS",
+            "detail": "No orphaned Like or Library relationships were returned."
+        }
+    ]
+}
