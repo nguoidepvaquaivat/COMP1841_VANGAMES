@@ -1,0 +1,1 @@
+<?php declare(strict_types=1);function totalJokes(PDO $pdo):int{return (int)$pdo->query('SELECT COUNT(*) FROM joke')->fetchColumn();}function allAuthors(PDO $pdo):array{return $pdo->query('SELECT id,name FROM author ORDER BY name')->fetchAll();}function allCategories(PDO $pdo):array{return $pdo->query('SELECT id,categoryName FROM category ORDER BY categoryName')->fetchAll();}

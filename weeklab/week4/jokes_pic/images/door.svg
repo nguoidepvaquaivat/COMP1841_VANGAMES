@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 82" role="img" aria-labelledby="title">
+  <title id="title">Door</title>
+  <rect width="82" height="82" fill="#f7f8fb"/>
+  <rect x="18" y="6" width="47" height="72" rx="2" fill="#80553b" stroke="#4d352b" stroke-width="3"/>
+  <rect x="25" y="13" width="33" height="58" fill="#bc8758" stroke="#5a3a2d" stroke-width="2"/>
+  <rect x="31" y="19" width="21" height="18" fill="none" stroke="#8c5c3b" stroke-width="2"/>
+  <rect x="31" y="43" width="21" height="20" fill="none" stroke="#8c5c3b" stroke-width="2"/>
+  <circle cx="54" cy="43" r="3" fill="#f2cf65" stroke="#8b6a22"/>
+  <path d="M3 37l10-5m-8 17l9-1" stroke="#526b85" stroke-linecap="round" stroke-width="3"/>
+</svg>

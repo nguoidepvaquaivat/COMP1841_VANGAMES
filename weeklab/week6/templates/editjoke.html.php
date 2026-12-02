@@ -1,0 +1,1 @@
+<h2>Edit Joke</h2><form method="post"><input type="hidden" name="id" value="<?=(int)$joke['id']?>"><label for="joketext">Edit your joke here:</label><textarea id="joketext" name="joketext" rows="4" required><?=htmlspecialchars($joke['joketext'])?></textarea><button>Update joke</button></form>

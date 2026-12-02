@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 24px; }
+table { border-collapse: collapse; max-width: 920px; }
+th, td { border: 1px solid #777; padding: 10px; text-align: left; vertical-align: middle; }
+th { background: #f1f1f1; }
+td:first-child { min-width: 340px; white-space: pre-line; }
+td:nth-child(2) { white-space: nowrap; }
+img { display: block; }

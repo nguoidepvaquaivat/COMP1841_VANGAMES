@@ -1,0 +1,28 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font: 1.2em Arial, Helvetica, sans-serif; }
+header { display: block; padding: 20px; background-color: #3cbc8d; border-bottom: 5px solid #757575; }
+h1 { width: 1000px; margin: auto; padding: 1.5em; color: white; font-weight: normal; text-shadow: 1px 1px 0 #444; }
+nav { background-color: #443a5c; }
+nav ul { display: table; width: 1000px; margin: auto; list-style: none; }
+nav li { display: table-cell; padding: 1em; text-align: center; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { color: #ddd; }
+main { width: 1000px; min-height: 30vh; margin: auto; padding: 20px 0 0; overflow: auto; background-color: #f7f7f7; box-shadow: -1000px 0 0 #f7f7f7, 1000px 0 0 #f7f7f7; }
+footer { padding: 1em; background-color: #ffc9a7; font-size: .8em; }
+p { margin-bottom: 1em; }
+h2 { margin-bottom: .75em; }
+form { display: block; clear: both; overflow: auto; }
+input, label, select, textarea { float: left; width: 15em; margin-bottom: 1em; padding: .5em; font: inherit; }
+label { clear: left; padding: 0; margin: 0; }
+textarea { height: 6em; }
+input[type="submit"] { clear: both; width: auto; margin-left: 15em; padding: .5em 1em; font-size: 1em; cursor: pointer; }
+button { display: block; clear: both; width: auto; margin-left: 15em; padding: .5em 1em; border: 0; background: #eee; color: #111; font: inherit; cursor: pointer; }
+.button { display: inline-block; width: auto; padding: .5em 1em; background: #eee; color: #111; text-decoration: none; }
+blockquote { display: table; margin-bottom: 1em; padding: .5em; border-bottom: 1px solid #ccc; }
+blockquote p { display: table-cell; width: 70%; vertical-align: top; }
+blockquote form { display: table-cell; width: 10%; }
+blockquote form input[type="submit"], blockquote form button { margin: 0; }
+blockquote p + p { width: auto; padding-right: 1em; }
+small { color: #444; }
+@media (max-width: 1020px) { h1, nav ul, main { width: calc(100% - 32px); } main { box-shadow: none; } }
+@media (max-width: 620px) { body { font-size: 1em; } nav ul, nav li { display: block; } nav li { padding: .65em; } input, label, select, textarea { float: none; width: 100%; } button { margin-left: 0; } blockquote, blockquote p, blockquote form { display: block; width: 100%; } }

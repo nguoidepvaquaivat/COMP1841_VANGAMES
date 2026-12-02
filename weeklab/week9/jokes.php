@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/DatabaseConnection.php';require __DIR__.'/includes/DatabaseFunctions.php';$result=allJokes($pdo);$totalJokes=totalJokes($pdo);ob_start();include __DIR__.'/templates/jokes.html.php';$output=ob_get_clean();$title='Joke List';include __DIR__.'/templates/layout.html.php';
